@@ -315,14 +315,15 @@
         gap: 8px;
       }
     }
-    @media (max-width: 768px) {
+   @media (max-width: 768px) {
   .hero {
-    height: 55vh;          /* 降低高度，減少裁切 */
-    min-height: 320px;
+    height: 60vh;
+    min-height: 340px;
   }
 
   .hero-bg {
-    object-position: center 25%;   /* 偏上顯示 */
+    object-fit: cover;
+    object-position: 30% 40%;   /* 左右 + 上下位置 */
   }
 }
   </style>
