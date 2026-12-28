@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>明愛臻藝坊 | Design Studio</title>
+  <title>明愛臻藝坊 | Caritas Creative Art Centre</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f7f7f5;
-      --text: #111;
+      --bg: #f8f7f4;
+      --text: #1a1a1a;
       --muted: #666;
-      --border: #e5e5e0;
+      --border: #e8e6e1;
     }
 
     * {
@@ -21,17 +21,12 @@
       box-sizing: border-box;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
     body {
-      font-family: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+      font-family: 'Noto Sans TC', system-ui, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
     }
 
     a {
@@ -39,249 +34,157 @@
       text-decoration: none;
     }
 
-    /* ========== HEADER ========== */
+    /* Header */
     .header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 100;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px 40px;
-  color: #111;
-  background: transparent;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 40px;
+      background: rgba(248, 247, 244, 0.92);
+      backdrop-filter: blur(10px);
     }
 
-    .logo {
-      font-family: 'Instrument Serif', serif;
-      font-size: 22px;
-      font-weight: 400;
-      letter-spacing: -0.02em;
-      font-style: italic;
-    }
-
-    .logo span {
-      font-style: normal;
+    .logo img {
+      height: 52px;
+      width: auto;
+      display: block;
     }
 
     .menu-btn {
       background: none;
       border: none;
-      color: inherit;
-      font-family: inherit;
       font-size: 15px;
       font-weight: 500;
       cursor: pointer;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.03em;
+      color: var(--text);
     }
 
-    /* ========== HERO ========== */
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      position: relative;
-      padding: 120px 40px 80px;
-    }
-
-    .hero-center {
-      position: relative;
-      max-width: 1100px;
-      margin: 0 auto;
+    /* Hero Image */
+    .hero-image {
       width: 100%;
-      text-align: center;
+      height: 70vh;
+      min-height: 420px;
+      margin-top: 88px;
+      overflow: hidden;
     }
 
-    .plus {
-      position: absolute;
-      top: -40px;
-      left: 50%;
-      transform: translateX(-50%);
-      font-size: 28px;
-      font-weight: 300;
-      opacity: 0.5;
-      line-height: 1;
-    }
-
-    .floating-o {
-      position: absolute;
-      top: -30px;
-      left: 42%;
-      transform: translateX(-50%);
-      font-size: 140px;
-      font-family: 'Instrument Serif', serif;
-      font-weight: 400;
-      color: rgba(0,0,0,0.06);
-      pointer-events: none;
-      user-select: none;
-      z-index: 0;
-      animation: float 8s ease-in-out infinite;
-    }
-
-    @keyframes float {
-      0%, 100% { transform: translateX(-50%) translateY(0) rotate(-8deg); }
-      50% { transform: translateX(-50%) translateY(-18px) rotate(-4deg); }
-    }
-
-    .hero-title {
-      position: relative;
-      z-index: 1;
-      font-family: 'Instrument Serif', serif;
-      font-size: clamp(64px, 11vw, 140px);
-      font-weight: 400;
-      line-height: 0.92;
-      letter-spacing: -0.03em;
-      text-transform: uppercase;
-    }
-
-    .hero-title span {
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
       display: block;
     }
 
-    .hero-left {
-      position: absolute;
-      left: 40px;
-      bottom: 100px;
-      font-size: 12px;
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      line-height: 1.6;
-      color: var(--muted);
-    }
-
-    /* ========== INTRO ========== */
+    /* Intro Text */
     .intro {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 40px 40px 100px;
+      max-width: 680px;
+      margin: 60px auto 40px;
+      padding: 0 24px;
       text-align: center;
     }
 
     .intro p {
-      font-size: 18px;
-      line-height: 1.7;
+      font-family: 'Noto Serif TC', serif;
+      font-size: 16px;
+      line-height: 1.9;
       color: #333;
-      margin-bottom: 32px;
+      margin-bottom: 28px;
     }
 
-    .intro a {
-      display: inline-block;
-      font-size: 14px;
-      font-weight: 500;
+    .intro-links {
+      font-size: 13px;
+      color: var(--muted);
       letter-spacing: 0.04em;
-      border-bottom: 1px solid var(--text);
-      padding-bottom: 2px;
-      transition: opacity 0.2s;
     }
 
-    .intro a:hover {
-      opacity: 0.6;
+    .intro-links a {
+      display: inline-block;
+      margin: 0 6px;
     }
 
-    /* ========== WORK ========== */
+    .intro-links a:hover {
+      color: var(--text);
+    }
+
+    /* Work Section */
     .work {
-      padding: 0 40px 120px;
-      max-width: 1200px;
+      max-width: 900px;
       margin: 0 auto;
+      padding: 40px 40px 80px;
     }
 
     .work-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      margin-bottom: 48px;
-      padding-bottom: 20px;
+      margin-bottom: 32px;
+      padding-bottom: 16px;
       border-bottom: 1px solid var(--border);
     }
 
     .work-header h2 {
-      font-family: 'Instrument Serif', serif;
-      font-size: 42px;
-      font-weight: 400;
-      letter-spacing: -0.02em;
-      line-height: 1.1;
+      font-family: 'Noto Serif TC', serif;
+      font-size: 28px;
+      font-weight: 500;
     }
 
     .work-header h2 span {
       display: block;
-      font-size: 18px;
-      font-family: 'Instrument Sans', sans-serif;
-      font-weight: 500;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
+      font-family: 'Noto Sans TC', sans-serif;
+      font-size: 13px;
+      font-weight: 400;
       color: var(--muted);
-      margin-bottom: 6px;
-    }
-
-    .work-list {
-      display: flex;
-      flex-direction: column;
+      letter-spacing: 0.08em;
+      margin-bottom: 4px;
     }
 
     .work-item {
-      display: grid;
-      grid-template-columns: 80px 1fr auto;
-      gap: 24px;
-      align-items: center;
-      padding: 32px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 22px 0;
       border-bottom: 1px solid var(--border);
-      transition: background 0.25s;
-      cursor: pointer;
     }
 
-    .work-item:hover {
-      background: rgba(0,0,0,0.015);
+    .work-left {
+      display: flex;
+      align-items: baseline;
+      gap: 24px;
     }
 
     .work-num {
-      font-family: 'Instrument Serif', serif;
-      font-size: 28px;
+      font-size: 15px;
       color: #aaa;
-      font-weight: 400;
+      min-width: 28px;
     }
 
     .work-title {
-      font-family: 'Instrument Serif', serif;
-      font-size: 28px;
-      font-weight: 400;
-      letter-spacing: -0.02em;
-      line-height: 1.2;
+      font-family: 'Noto Serif TC', serif;
+      font-size: 20px;
+      font-weight: 500;
     }
 
     .work-tags {
-      font-size: 13px;
+      font-size: 14px;
       color: var(--muted);
-      letter-spacing: 0.02em;
-      text-align: right;
-      max-width: 320px;
     }
 
-    /* ========== CTA ========== */
+    /* Contact Button */
     .cta {
       text-align: center;
-      padding: 80px 40px 120px;
-      border-top: 1px solid var(--border);
-    }
-
-    .cta p {
-      font-family: 'Instrument Serif', serif;
-      font-size: 32px;
-      margin-bottom: 28px;
-      letter-spacing: -0.02em;
+      padding: 20px 0 90px;
     }
 
     .cta a {
       display: inline-block;
-      font-size: 14px;
-      font-weight: 500;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
       border: 1px solid var(--text);
-      padding: 14px 32px;
+      padding: 12px 36px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
       transition: all 0.25s;
     }
 
@@ -290,10 +193,10 @@
       color: #fff;
     }
 
-    /* ========== FOOTER ========== */
+    /* Footer */
     .footer {
-      padding: 60px 40px 40px;
       border-top: 1px solid var(--border);
+      padding: 50px 40px 30px;
       display: grid;
       grid-template-columns: 1fr 1fr 1fr;
       gap: 40px;
@@ -302,16 +205,15 @@
     }
 
     .footer h4 {
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
+      font-size: 12px;
+      font-weight: 500;
       color: var(--text);
-      margin-bottom: 16px;
+      letter-spacing: 0.06em;
+      margin-bottom: 14px;
     }
 
     .footer p, .footer a {
-      line-height: 1.7;
+      line-height: 1.8;
       display: block;
     }
 
@@ -323,13 +225,13 @@
       grid-column: 1 / -1;
       display: flex;
       justify-content: space-between;
-      padding-top: 40px;
-      margin-top: 20px;
+      padding-top: 30px;
+      margin-top: 10px;
       border-top: 1px solid var(--border);
       font-size: 12px;
     }
 
-    /* ========== MENU OVERLAY ========== */
+    /* Menu Overlay */
     .menu-overlay {
       position: fixed;
       inset: 0;
@@ -342,7 +244,7 @@
       align-items: center;
       opacity: 0;
       visibility: hidden;
-      transition: all 0.4s ease;
+      transition: all 0.35s ease;
     }
 
     .menu-overlay.open {
@@ -353,205 +255,172 @@
     .menu-overlay nav {
       display: flex;
       flex-direction: column;
-      gap: 20px;
+      gap: 18px;
       text-align: center;
     }
 
     .menu-overlay a {
-      font-family: 'Instrument Serif', serif;
-      font-size: 48px;
-      letter-spacing: -0.02em;
+      font-family: 'Noto Serif TC', serif;
+      font-size: 32px;
       transition: opacity 0.2s;
     }
 
     .menu-overlay a:hover {
-      opacity: 0.5;
+      opacity: 0.55;
     }
 
     .menu-close {
       position: absolute;
-      top: 28px;
+      top: 24px;
       right: 40px;
       background: none;
       border: none;
       color: #fff;
       font-size: 15px;
-      font-family: inherit;
       cursor: pointer;
     }
 
-    /* ========== RESPONSIVE ========== */
-    @media (max-width: 900px) {
-      .header, .hero, .intro, .work, .cta, .footer {
-        padding-left: 24px;
-        padding-right: 24px;
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header {
+        padding: 16px 20px;
       }
 
-      .hero-left {
-        left: 24px;
-        bottom: 60px;
+      .hero-image {
+        height: 50vh;
+        margin-top: 76px;
+      }
+
+      .work {
+        padding: 30px 20px 60px;
       }
 
       .work-item {
-        grid-template-columns: 50px 1fr;
-        gap: 16px;
-      }
-
-      .work-tags {
-        grid-column: 2;
-        text-align: left;
-        margin-top: 4px;
+        flex-direction: column;
+        gap: 6px;
       }
 
       .footer {
         grid-template-columns: 1fr;
-        gap: 32px;
+        gap: 28px;
+        padding: 40px 20px 20px;
       }
 
-      .floating-o {
-        font-size: 90px;
-        left: 38%;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .hero-title {
-        font-size: 52px;
-      }
-
-      .work-title {
-        font-size: 22px;
-      }
-
-      .menu-overlay a {
-        font-size: 36px;
+      .footer-bottom {
+        flex-direction: column;
+        gap: 8px;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- HEADER -->
+  <!-- Header -->
   <header class="header">
-    <a href="#" class="logo"><img src="Artcentrelogo.png" alt="明愛臻藝坊" style="height: 72px; width: auto; display: block;"></a>
+    <a href="#" class="logo">
+      <img src="logo.png" alt="明愛臻藝坊">
+    </a>
     <button class="menu-btn" id="menuBtn">Menu</button>
   </header>
 
-  <!-- MENU OVERLAY -->
+  <!-- Menu Overlay -->
   <div class="menu-overlay" id="menuOverlay">
     <button class="menu-close" id="menuClose">Close</button>
     <nav>
-      <a href="#">Home</a>
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a href="#">Lab</a>
+      <a href="#">首頁</a>
+      <a href="#work">作品</a>
+      <a href="#about">關於我們</a>
+      <a href="#contact">聯絡我們</a>
     </nav>
   </div>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-center">
-      <div class="plus">+</div>
-      <div class="floating-o">Ø</div>
-      <h1 class="hero-title">
-        <span>Taking</span>
-        <span>Brands</span>
-        <span>Further</span>
-      </h1>
-    </div>
-    <div class="hero-left">
-      A Digital<br>
-      First<br>
-      Design Studio
-    </div>
-  </section>
+  <!-- Hero Image -->
+  <div class="hero-image">
+    <!-- 請將下面 src 改成你實際上傳嘅相片檔名 -->
+    <img src="hero.jpg" alt="明愛臻藝坊作品">
+  </div>
 
-  <!-- INTRO -->
+  <!-- Intro -->
   <section class="intro" id="about">
     <p>
-      Through strategy, innovation and creativity we take your brand on a journey of discovery and transformation creating emotional experiences that leave a lasting impression and drive behaviour.
+      由明愛臻藝坊長者、照顧者親手打造，以金屬和陶泥作主要材料。<br>
+      火光之下，剛與柔相遇，<br>
+      金屬經過千錘百鍊、退火打磨成形；<br>
+      陶泥則經掌心的力道推搓塑成，過千度燒製。<br>
+      留下的是心意，是回憶，是紀念。
     </p>
-    <a href="#">About us</a>
+    <div class="intro-links">
+      <a href="#about">About us</a> · 
+      <a href="#">香港製造</a> · 
+      <a href="#">Made in Hong Kong</a>
+    </div>
   </section>
 
-  <!-- WORK -->
+  <!-- Work -->
   <section class="work" id="work">
     <div class="work-header">
       <h2>
-        <span>Our</span>
-        Latest Work
+        <span>我們的</span>
+        作品
       </h2>
     </div>
 
-    <div class="work-list">
-      <div class="work-item">
-        <div class="work-num">01</div>
-        <div>
-          <div class="work-title">Primland Residences</div>
-        </div>
-        <div class="work-tags">3D, Strategy, Digital, UI/UX, Art Direction</div>
+    <div class="work-item">
+      <div class="work-left">
+        <span class="work-num">01</span>
+        <span class="work-title">金工首飾</span>
       </div>
+      <span class="work-tags">銅戒指、銅手扼</span>
+    </div>
 
-      <div class="work-item">
-        <div class="work-num">02</div>
-        <div>
-          <div class="work-title">111 West 57th Street</div>
-        </div>
-        <div class="work-tags">Strategy, Digital, UI/UX, Development</div>
+    <div class="work-item">
+      <div class="work-left">
+        <span class="work-num">02</span>
+        <span class="work-title">器皿</span>
       </div>
+      <span class="work-tags">陶瓷</span>
+    </div>
 
-      <div class="work-item">
-        <div class="work-num">03</div>
-        <div>
-          <div class="work-title">Above the Clouds</div>
-        </div>
-        <div class="work-tags">3D, Strategy, Digital, UI/UX, Development, Art Direction</div>
+    <div class="work-item">
+      <div class="work-left">
+        <span class="work-num">03</span>
+        <span class="work-title">擺設</span>
       </div>
-
-      <div class="work-item">
-        <div class="work-num">04</div>
-        <div>
-          <div class="work-title">Explore Primland</div>
-        </div>
-        <div class="work-tags">3D, Digital, UI/UX, Development, Strategy</div>
-      </div>
+      <span class="work-tags">陶瓷</span>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="cta" id="contact">
-    <p>Ready to take your brand to new and exciting places?</p>
-    <a href="mailto:info@outpost.design">Contact</a>
-  </section>
+  <!-- Contact Button -->
+  <div class="cta" id="contact">
+    <a href="mailto:your-email@example.com">CONTACT</a>
+  </div>
 
-  <!-- FOOTER -->
+  <!-- Footer -->
   <footer class="footer">
     <div>
-      <h4>Our Address</h4>
+      <h4>位置</h4>
       <p>
-        The Colony<br>
-        Altrincham Road<br>
-        Wilmslow, Cheshire<br>
-        United Kingdom<br>
-        SK9 4LY
+        葵涌<br>
+        大連排道132至134號<br>
+        TLP132<br>
+        1樓A室
       </p>
     </div>
     <div>
-      <h4>Get in Touch</h4>
-      <a href="mailto:info@outpost.design">info@outpost.design</a>
-      <a href="tel:+441260285825">01260 285 825</a>
+      <h4>聯絡我們</h4>
+      <p>
+        電話: 31064400<br>
+        WhatsApp: 96880540
+      </p>
     </div>
     <div>
-      <h4>Connect With Us</h4>
-      <a href="#">X</a>
+      <h4>關於我們</h4>
       <a href="#">Instagram</a>
-      <a href="#">LinkedIn</a>
-      <a href="#">Behance</a>
-      <a href="#">Dribbble</a>
+      <a href="#">Facebook</a>
+      <a href="#">主網頁</a>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Outpost. All rights reserved.</span>
+      <span>© Caritas HK - Caritas Creative Art Centre All Rights Reserved</span>
       <a href="#">Terms & Conditions</a>
     </div>
   </footer>
@@ -569,7 +438,6 @@
       menuOverlay.classList.remove('open');
     });
 
-    // Close menu when clicking a link
     menuOverlay.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
         menuOverlay.classList.remove('open');
