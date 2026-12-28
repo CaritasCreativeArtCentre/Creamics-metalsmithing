@@ -67,19 +67,20 @@
 
     /* Hero Image */
     .hero-image {
-      width: 100%;
-      height: 70vh;
-      min-height: 420px;
-      margin-top: 88px;
-      overflow: hidden;
-    }
+  width: 100%;
+  margin-top: 88px;
+  overflow: hidden;
+  background: #111;          /* 如果圖片未填滿會有底色 */
+}
 
-    .hero-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
+.hero-image img {
+  width: 100%;
+  height: auto;              /* 改成 auto，保持原圖比例 */
+  max-height: 85vh;          /* 最高唔超過畫面 85% */
+  object-fit: contain;       /* 改成 contain，顯示成張圖 */
+  display: block;
+  margin: 0 auto;
+}
 
     /* Intro Text */
     .intro {
