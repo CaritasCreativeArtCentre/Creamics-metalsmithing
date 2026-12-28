@@ -315,6 +315,16 @@
         gap: 8px;
       }
     }
+    @media (max-width: 768px) {
+  .hero {
+    height: 55vh;          /* 降低高度，減少裁切 */
+    min-height: 320px;
+  }
+
+  .hero-bg {
+    object-position: center 25%;   /* 偏上顯示 */
+  }
+}
   </style>
 </head>
 <body>
