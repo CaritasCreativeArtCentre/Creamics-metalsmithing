@@ -317,13 +317,13 @@
     }
    @media (max-width: 768px) {
   .hero {
-    height: 60vh;
-    min-height: 340px;
+    height: 50vh;              /* 降低高度，減少裁切 */
+    min-height: 280px;
   }
 
   .hero-bg {
     object-fit: cover;
-    object-position: 30% 40%;   /* 左右 + 上下位置 */
+    object-position: center center;
   }
 }
   </style>
