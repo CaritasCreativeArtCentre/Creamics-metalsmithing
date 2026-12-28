@@ -68,18 +68,19 @@
     /* Hero Image */
     .hero-image {
   width: 100%;
+  height: 70vh;          /* 可以改 65vh ~ 80vh 試下 */
+  min-height: 400px;
   margin-top: 88px;
   overflow: hidden;
-  background: #111;          /* 如果圖片未填滿會有底色 */
+  background: #111;
 }
 
 .hero-image img {
   width: 100%;
-  height: auto;              /* 改成 auto，保持原圖比例 */
-  max-height: 85vh;          /* 最高唔超過畫面 85% */
-  object-fit: contain;       /* 改成 contain，顯示成張圖 */
+  height: 100%;
+  object-fit: cover;     /* 填滿，無黑邊 */
+  object-position: center; /* 保持主要內容喺中間 */
   display: block;
-  margin: 0 auto;
 }
 
     /* Intro Text */
